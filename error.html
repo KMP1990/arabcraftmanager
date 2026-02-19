@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خطأ - ArabCraft</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;900&display=swap');
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            background: rgba(255, 255, 255, 0.98);
+            border-radius: 30px;
+            padding: 40px;
+            max-width: 600px;
+            text-align: center;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+            border: 3px solid #FFD700;
+            position: relative;
+        }
+        .back-home {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+        }
+        .back-btn {
+            background: #1a1a2e;
+            color: #FFD700;
+            padding: 10px 20px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            border: 2px solid #FFD700;
+            transition: all 0.3s;
+        }
+        .back-btn:hover {
+            background: #FFD700;
+            color: #1a1a2e;
+        }
+        h1 { color: #1a1a2e; font-size: 2.2em; margin-bottom: 20px; }
+        .error-icon { font-size: 80px; margin: 20px 0; }
+        p { color: #666; font-size: 1.2em; margin: 20px 0; }
+        .btn {
+            display: inline-block;
+            padding: 15px 40px;
+            background: linear-gradient(45deg, #FFD700, #FFA500);
+            color: #1a1a2e;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 700;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="back-home">
+            <a href="/" class="back-btn"><i class="fas fa-home"></i> الرئيسية</a>
+        </div>
+        <h1>😢 الملف مش موجود!</h1>
+        <div class="error-icon">❌</div>
+        <p>الملف هذا إما انمسح أو انتهت صلاحيته (30 يوم)</p>
+        <a href="/" class="btn">🏠 رجوع للرئيسية</a>
+    </div>
+</body>
+</html>
